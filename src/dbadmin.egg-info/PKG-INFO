@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: dbadmin
+Version: 0.1.0
+Summary: Encrypted DB admin CLI (Oracle, MySQL, DB2, Doris, SSH)
+Requires-Python: >=3.10
+Requires-Dist: click>=8.1
+Requires-Dist: cryptography>=42.0
+Requires-Dist: pymysql>=1.1
+Requires-Dist: oracledb>=2.0
+Requires-Dist: paramiko>=3.4
+Provides-Extra: db2
+Requires-Dist: ibm_db>=3.2; extra == "db2"

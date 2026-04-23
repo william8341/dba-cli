@@ -1,0 +1,9 @@
+.dbadmin/
+credentials.enc
+key.bin
+**/credentials.enc
+**/key.bin
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
